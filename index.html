@@ -104,6 +104,14 @@ h2{font:800 clamp(36px,10vw,48px)/.95 var(--display);text-transform:uppercase;te
 .week li{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .week .mono{color:var(--accent);padding-top:3px}
 .stack-title{margin-top:18px;color:var(--muted)}
+/* story */
+.story-photo{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 15%;border-radius:14px;border:1px solid var(--line);margin-bottom:20px}
+.story p{color:var(--muted);font-size:16px;line-height:1.6;margin-top:12px}
+.story p.turn{color:var(--fg);font-size:18px;font-weight:600}
+.story-path{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:20px;list-style:none;padding:0}
+.story-path li{padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:13px}
+.story-path li:not(:last-child)::after{content:"→";margin-left:10px;color:var(--muted)}
+.story-path li.is-now{border-color:var(--accent);color:var(--accent);font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chip{padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);font-size:13px}
 
@@ -190,8 +198,23 @@ textarea{width:100%;min-height:84px;resize:vertical;background:var(--bg);color:v
     <p class="lede">1:1 lifestyle coaching for people who can't switch off. Breathwork, sleep, stress, emotions and movement, built into the day you already have.</p>
     <div class="cta">
       <button type="button" class="btn btn-primary" data-scroll="programs">Choose a program</button>
-      <button type="button" class="btn btn-ghost" data-scroll="method">How it works</button>
+      <button type="button" class="btn btn-ghost" data-scroll="story">My story</button>
     </div>
+  </section>
+
+  <section class="sec story" id="story">
+    <div class="sec-head">
+      <p class="eyebrow">My story</p>
+      <h2>I've trained since I was 12. I only just felt fit.</h2>
+    </div>
+    <img class="story-photo" src="shaan.jpg" alt="Shaan cycling on a road lined with green trees" width="720" height="1001" loading="lazy">
+    <p>It started with sprinting. Then long distance. Then the gym, where I learned how muscle really grows. I got big, and I didn't feel good. So I cut down, got lean and started MMA. Still searching for what fit actually feels like.</p>
+    <p class="turn">It was never the muscle. It was my nervous system.</p>
+    <p>Breath. Sleep. Morning light. A body that knows how to calm down, and a mind that isn't running on stress all day.</p>
+    <p>I've coached people on their training before. Now I coach the whole picture: nervous system, mind, emotions and body. One person at a time.</p>
+    <ul class="story-path" aria-label="Shaan's path">
+      <li>Sprinting</li><li>Long distance</li><li>Gym</li><li>MMA</li><li class="is-now">Nervous system</li>
+    </ul>
   </section>
 
   <section class="sec" id="results" hidden>
