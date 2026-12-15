@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phase Light: privacy policy</title>
+<style>
+  :root{--bg:#0b0f1d;--surface:#121829;--line:#272f4a;--fg:#eef0f7;--muted:#97a0ba;--accent:#ffc247;color-scheme:dark}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;padding:40px 20px 80px}
+  main{max-width:640px;margin:0 auto}
+  h1{font:800 40px/1.05 'Arial Narrow','Impact',sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:0 0 6px;color:var(--accent)}
+  h2{font-size:18px;margin:32px 0 8px}
+  p,li{color:var(--fg)}
+  .muted{color:var(--muted)}
+  ul{padding-left:20px}
+  code{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Phase Light</h1>
+  <p class="muted">Privacy policy · Effective 15 December 2026</p>
+
+  <h2>The short version</h2>
+  <p>Phase Light collects nothing about you. It does not read, store or send the content of the pages you visit, and it has no analytics, ads or trackers.</p>
+
+  <h2>What it stores</h2>
+  <p>Two settings: which light you picked (Dawn, Noon, Dusk, Night, Auto or Off) and the strength slider. They are saved with Chrome's own <code>chrome.storage.sync</code>. If you have Chrome sync turned on, Google syncs these two settings between your own browsers, under Google's privacy policy. Nobody else, including the developer, can see them.</p>
+
+  <h2>What it sends</h2>
+  <p>Nothing. The extension makes no network requests. Its fonts and images are packaged inside it. The only link out is "Why these lights? · Coach Shaan", which opens the developer's website when you click it.</p>
+
+  <h2>Why it asks for its permissions</h2>
+  <ul>
+    <li><strong>Read and change data on all websites</strong>: needed to lay a see-through colour sheet over each page you open. The extension adds that sheet and nothing else; it never reads what's on the page.</li>
+    <li><strong>Storage</strong>: to remember your two settings.</li>
+    <li><strong>Alarms</strong>: to check the time once a minute, so Auto can switch lights and update the toolbar icon.</li>
+    <li><strong>Scripting</strong>: to tint tabs that were already open when you installed or updated the extension.</li>
+  </ul>
+
+  <h2>Removing it</h2>
+  <p>Remove Phase Light from <code>chrome://extensions</code> and its settings are deleted with it.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: reach the developer through <a href="https://breathingcode.netlify.app/">breathingcode.netlify.app</a>.</p>
+  <p class="muted">If this policy ever changes, the new version will be posted on this page with a new date.</p>
+</main>
+</body>
+</html>
