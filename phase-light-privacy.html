@@ -20,23 +20,24 @@
 <body>
 <main>
   <h1>Phase Light</h1>
-  <p class="muted">Privacy policy · Effective 15 December 2026</p>
+  <p class="muted">Privacy policy · Effective 17 December 2026</p>
 
   <h2>The short version</h2>
   <p>Phase Light collects nothing about you. It does not read, store or send the content of the pages you visit, and it has no analytics, ads or trackers.</p>
 
   <h2>What it stores</h2>
-  <p>Two settings: which light you picked (Dawn, Noon, Dusk, Night, Auto or Off) and the strength slider. They are saved with Chrome's own <code>chrome.storage.sync</code>. If you have Chrome sync turned on, Google syncs these two settings between your own browsers, under Google's privacy policy. Nobody else, including the developer, can see them.</p>
+  <p>Only your settings: which light you picked (Dawn, Noon, Dusk, Night, Auto or Off), the strength slider, whether wind-down is on, your bedtime and whether you want the wind-down nudge. They are saved with Chrome's own <code>chrome.storage.sync</code>. If you have Chrome sync turned on, Google syncs these settings between your own browsers, under Google's privacy policy. The extension also keeps one date on your computer (<code>chrome.storage.local</code>) so the nudge appears at most once an evening. Nobody else, including the developer, can see any of this.</p>
 
   <h2>What it sends</h2>
-  <p>Nothing. The extension makes no network requests. Its fonts and images are packaged inside it. The only link out is "Why these lights? · Coach Shaan", which opens the developer's website when you click it.</p>
+  <p>Nothing. The extension makes no network requests. Its fonts and images are packaged inside it. The only links out go to the developer's website ("Why these lights? · Coach Shaan" and "More on breath &amp; sleep"), and only when you click them.</p>
 
   <h2>Why it asks for its permissions</h2>
   <ul>
     <li><strong>Read and change data on all websites</strong>: needed to lay a see-through colour sheet over each page you open. The extension adds that sheet and nothing else; it never reads what's on the page.</li>
-    <li><strong>Storage</strong>: to remember your two settings.</li>
-    <li><strong>Alarms</strong>: to check the time once a minute, so Auto can switch lights and update the toolbar icon.</li>
+    <li><strong>Storage</strong>: to remember your settings.</li>
+    <li><strong>Alarms</strong>: to check the time once a minute, so Auto can switch lights, fade through wind-down and update the toolbar icon.</li>
     <li><strong>Scripting</strong>: to tint tabs that were already open when you installed or updated the extension.</li>
+    <li><strong>Notifications</strong>: to show one quiet note when your wind-down hour starts. You can turn it off with "Nudge me" in the popup.</li>
   </ul>
 
   <h2>Removing it</h2>
